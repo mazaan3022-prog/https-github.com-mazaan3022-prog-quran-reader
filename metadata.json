@@ -1,0 +1,5 @@
+{
+  "name": "Noor-e-Quran Audio Reader",
+  "description": "An accessible Quran reading application focused on Surah Ar-Rahman and Surah Muhammad. Features word-by-word audio playback for visually impaired users and AI-powered insights.",
+  "requestFramePermissions": []
+}
